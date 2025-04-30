@@ -90,7 +90,7 @@ El cliente (app móvil) consume estos servicios a través de peticiones HTTPS, m
 
 ---
 
-# 📡 Conway’s Law aplicado
+# Conway’s Law aplicado
 
 La estructura modular de la app refleja cómo se organiza el desarrollo del proyecto:
 
