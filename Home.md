@@ -1,4 +1,4 @@
-# 📐 Architectural Analysis
+# Architectural Analysis
 
 La arquitectura de SecretSpot se compone de:
 
@@ -15,7 +15,7 @@ La arquitectura de SecretSpot se compone de:
 
 ---
 
-# ✅ Success Criteria
+# Success Criteria
 
 - El usuario puede registrarse o iniciar sesión sin errores.
 - El escaneo de QR desbloquea un lugar en menos de 3 segundos.
@@ -26,7 +26,7 @@ La arquitectura de SecretSpot se compone de:
 
 ---
 
-# 👤 User Stories
+# User Stories
 
 - Como usuario nuevo, quiero registrarme para guardar mi progreso.
 - Como explorador, quiero recibir pistas para descubrir lugares cercanos.
@@ -37,7 +37,7 @@ La arquitectura de SecretSpot se compone de:
 
 ---
 
-# 📋 Requirements
+# Requirements
 
 ### Funcionales:
 - Registro y login mediante correo electrónico o Google.
@@ -57,7 +57,7 @@ La arquitectura de SecretSpot se compone de:
 
 ---
 
-# ⚠️ Risks
+# Risks
 
 - Fallos de escaneo QR en dispositivos con mala cámara.
 - Pérdida de conexión durante procesos críticos (registro, escaneo).
@@ -67,7 +67,7 @@ La arquitectura de SecretSpot se compone de:
 
 ---
 
-# ⛔ Constraints
+# Constraints
 
 - El desarrollo debe completarse antes del 21/26 de junio.
 - Solo se permite una API externa (Google Places) y una librería externa (lector QR).
@@ -76,7 +76,7 @@ La arquitectura de SecretSpot se compone de:
 
 ---
 
-# 🔁 Client-Server Model
+# Client-Server Model
 
 SecretSpot utiliza Firebase como backend para:
 
